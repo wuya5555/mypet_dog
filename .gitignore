@@ -1,0 +1,8 @@
+Mypet/Objects/
+Mypet/Listings/
+Mypet/build_out.txt
+Mypet/*.uvoptx
+Mypet/*.uvguix.*
+Mypet/.vscode/
+Mypet/Hardware/Action.c.bak
+.vscode/
